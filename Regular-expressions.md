@@ -33,3 +33,5 @@ a word.
  [0-9].
 
 `\D` Matches any non-digit character; equivalent to the set [^0-9].
+
+E-Mail verification example /^[0-9 a-z _ - \.]+@[0-9 a-z \. _ -]+\.[a-z]{2,3}$/i
